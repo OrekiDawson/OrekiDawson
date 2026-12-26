@@ -1,8 +1,18 @@
 # 我是 Oreki
 
-我做一些自己想长期使用的软件，也给喜欢的开源项目补上缺失的功能。我正在做开发工作台、输入法、Android 应用，以及 Antimatter Dimensions: Hyperfast。
+我喜欢儿童文化、绘本、玩具，也做一些自己想长期使用的软件。最近的创作重心是小乐，一个不断丰富的原创绘本世界。
 
-### 我正在做的项目
+## 目前的创作：小乐
+
+**[小乐](https://github.com/OrekiDawson/xiaole)** 是我的原创角色与绘本创作项目。从衣柜、玩具、家庭生活到校园、广播体操和游乐园，我希望把小乐的日常一点点画出来。
+
+我负责提出创意、确定角色设定和审美方向，借助 AI 协作完成文档、原画和持续迭代。比起单纯开发软件，我现在更享受这种能不断看见新作品的创作过程。
+
+[项目主页](https://github.com/OrekiDawson/xiaole) · [制作看板](https://github.com/OrekiDawson/xiaole/blob/main/docs/蜂巢制作看板.md)
+
+## 软件与开源项目
+
+以下是我开发或参与过的软件项目。
 
 - **[Twinny](https://github.com/OrekiDawson/Twinny)**：让我离开电脑后，也能从飞书接着给 Codex 派活。飞书 / Lark 桥接已有公开 Alpha，原生桌面工作台仍在开发。[下载 Alpha](https://github.com/OrekiDawson/Twinny/releases)
 - **[WowType](https://github.com/OrekiDawson/WowType)**：我参与开发的输入法，希望长句、语音和跨平台设置都更顺手。个人分支用于开发和验证，安装与可用平台请看[上游项目](https://github.com/Gloridust/WowType)。
